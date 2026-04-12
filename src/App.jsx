@@ -1,5 +1,5 @@
 import './App.css'
-import Dog from './components/dog.jsx'
+import Dog from './components/Dog.jsx'
 import {Canvas} from '@react-three/fiber'
 
 function App() {
